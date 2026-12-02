@@ -56,7 +56,7 @@ and your best lap.
 3. `3-battle.jpg` — lap 2, a six-car fight through the S-bend
 4. `4-podium.jpg` — race results: all six finishers and their times
 
-All screenshots are 1280×768 JPEG, taken from the game running in headless
+All screenshots are 1280×625 JPEG, taken from the game running in headless
 Chromium via `?shot=<name>&seed=1`, which stages the scene with a seeded
 autopilot and sets `window.__shotReady` once painted. Re-running them
 produces byte-identical files.
