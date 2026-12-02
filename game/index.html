@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sunset Apex — Cliffside Grand Prix</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #101623; height: 100%; }
+  body { display: flex; align-items: center; justify-content: center; min-height: 100vh; }
+  #wrap { width: min(1280px, 100vw, calc((100vh - 36px) * 16 / 9)); }
+  canvas { display: block; width: 100%; height: auto; background: #5d8a3c; }
+  #help { color: #c9d2de; font: 14px system-ui, sans-serif; text-align: center; padding: 10px 0 14px; }
+  #help b { color: #ffcf3d; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div id="help"><b>Sunset Apex</b> — ↑/W accelerate · ↓/S brake · ←→/A D steer · mouse steers too · R restart · P pause · M sound</div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
